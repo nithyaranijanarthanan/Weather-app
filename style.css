@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(160deg, #0d0d0d, #1a001f); /* deep black to purple */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 15px;
+  color: #eee;
+}
+
+/* Intro / Landing Section */
+.intro {
+  text-align: center;
+  margin-bottom: 35px;
+  padding: 20px;
+  background: linear-gradient(135deg, #12001a, #1f1f2e);
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  max-width: 600px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.intro h1 {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: #bb86fc;
+  margin-bottom: 12px;
+}
+
+.intro p {
+  font-size: 1rem;
+  color: #bbb;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Main App Container */
+.app-main {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(20, 20, 30, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.app-main:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.75);
+}
+
+/* Header */
+.header h4 {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #bb86fc;
+  margin-bottom: 10px;
+}
+
+#date-time {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+/* Search Box */
+.input-box {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #4a148c;
+  font-size: 1rem;
+  text-align: center;
+  background: #1c1c1c;
+  color: #eee;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #bb86fc;
+  background: #2a2a2a;
+}
+
+/* Location Button */
+.location-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #4a148c;
+  color: #eee;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.location-btn:hover {
+  background: #6a1b9a;
+}
+
+/* Weather Box */
+.weather-body {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #2a003f, #1a1a1a);
+  color: #f5f5f5;
+  display: none;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.location-deatils {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #d1c4e9;
+}
+
+.weather-status {
+  margin: 12px 0;
+}
+
+#weather-icon {
+  font-size: 3.5rem;
+  margin: 8px 0;
+  color: #bb86fc;
+}
+
+.temp {
+  font-size: 3.8rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-shadow: 2px 3px rgba(0,0,0,0.6);
+  color: #bb86fc;
+}
+
+.weather {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 6px;
+  color: #e0e0e0;
+}
+
+.min-max {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* Extra Details */
+.day_details {
+  margin-top: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.sun-detail, .basic {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+  transition: background 0.3s ease;
+}
+
+.sun-detail:hover, .basic:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+.footer a {
+  color: #bb86fc;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  body {
+    padding: 25px 10px;
+  }
+
+  .app-main {
+    padding: 20px 12px;
+  }
+
+  .intro h1 {
+    font-size: 2rem;
+  }
+
+  .temp {
+    font-size: 3rem;
+  }
+
+  .weather {
+    font-size: 1.2rem;
+  }
+}

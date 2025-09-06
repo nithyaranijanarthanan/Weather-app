@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather app</title>
+    <link rel="shortcut icon" href="img/bg.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Intro / Info Section -->
+  <section class="intro">
+    <h1>🌍 Weather App</h1>
+    <p>
+      Get real-time weather updates for any city or your current location.  
+      Powered by <strong>OpenWeather API</strong>.
+    </p>
+  </section>
+
+  <!-- Weather App -->
+  <div class="app-main" id="parent">
+    <!-- Header with clock -->
+    <div class="header">
+      <h4>Check Weather</h4>
+      <p id="date-time"></p>
+    </div>
+
+    <!-- Search -->
+    <div class="searchInputBox">
+      <input type="text" id="input-box" class="input-box" placeholder="Enter city name...">
+      <button id="location-btn" class="location-btn">📍 Use My Location</button>
+    </div>
+
+    <!-- Welcome card -->
+    <div class="welcome-card" id="welcome-card">
+      <i class="fas fa-cloud-sun fa-4x"></i>
+      <p>Search for a city or use your location 🌍</p>
+    </div>
+
+    <!-- Weather display -->
+    <div class="weather-body" id="weather-body">
+      <div class="location-deatils" id="city"></div>
+      <div class="weather-status">
+        <i id="weather-icon" class="fas fa-sun"></i>
+        <div class="temp" id="temp">--°C</div>
+        <div class="weather" id="weather">---</div>
+        <div class="min-max" id="min-max">--°C / --°C</div>
+      </div>
+
+      <!-- Extra details -->
+      <div class="day_details">
+        <div class="basic">Humidity: <span id="humidity">--%</span></div>
+        <div class="basic">Wind: <span id="wind">-- km/h</span></div>
+        <div class="sun-detail">Sunrise: <span id="sunrise">--:--</span></div>
+        <div class="sun-detail">Sunset: <span id="sunset">--:--</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Font Awesome + Script -->
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+</body>
+
+
+
+</html>
